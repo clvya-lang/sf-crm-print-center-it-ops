@@ -1,0 +1,12 @@
+{
+  "orgName": "FedEx Office Retail IT & Print Ops CRM",
+  "edition": "Developer",
+  "features": [
+    "EnableSetPasswordInApi"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}

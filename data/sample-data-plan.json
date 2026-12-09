@@ -1,0 +1,18 @@
+[
+  {
+    "sobject": "Store_Tech_Asset__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Store_Tech_Asset__c.json"
+    ]
+  },
+  {
+    "sobject": "IT_Support_Case__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "IT_Support_Case__c.json"
+    ]
+  }
+]

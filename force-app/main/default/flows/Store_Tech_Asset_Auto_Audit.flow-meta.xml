@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <description>Flags Store Tech Assets when Operational Status changes to Offline - Maintenance.</description>
+    <interviewLabel>FedEx Office Retail IT &amp; Print Ops CRM - Store Tech Asset Auto-Audit {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FedEx Office Retail IT &amp; Print Ops CRM - Store Tech Asset Auto-Audit</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <object>Store_Tech_Asset__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Store_Tech_Asset__c",
+        "referenceId": "Store_Tech_Asset__cRef1"
+      },
+      "Name": "Xerox Versant 280 Press #1",
+      "Asset_Type__c": "Commercial Printer",
+      "Operational_Status__c": "Online",
+      "Store_Location_Code__c": "FXO-ATL-0412"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "IT_Support_Case__c",
+        "referenceId": "IT_Support_Case__cRef1"
+      },
+      "Name": "FXO-CASE-771",
+      "Store_Tech_Asset__c": "@Store_Tech_Asset__cRef1",
+      "Issue_Category__c": "Driver / Software",
+      "Resolved__c": true
+    }
+  ]
+}
