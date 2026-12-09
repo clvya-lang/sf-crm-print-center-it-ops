@@ -5,7 +5,7 @@
       "default": true
     }
   ],
-  "name": "sf-crm-fedex-office-support",
+  "name": "sf-crm-print-center-it-ops",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "68.0"
